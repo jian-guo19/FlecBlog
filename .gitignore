@@ -79,3 +79,8 @@ coverage.txt
 # 上传文件
 server/uploads/*
 !server/uploads/.gitkeep
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
